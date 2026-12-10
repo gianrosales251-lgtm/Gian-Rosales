@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gian Rosales — second-year IT student and aspiring developer.">
+  <title>Gian Rosales | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --panel: #161b22;
+      --panel-2: #21262d;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --blue: #58a6ff;
+      --green: #3fb950;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px max(5vw, 20px);
+      background: rgba(13,17,23,.92);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+    .brand { color: var(--text); font-weight: 700; letter-spacing: .2px; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: var(--muted); font-size: .92rem; }
+    nav a:hover { color: var(--text); }
+    .container { width: min(1080px, 90%); margin: auto; }
+    .hero {
+      min-height: 490px; display: grid; align-content: center;
+      padding: 80px 0 65px;
+    }
+    .eyebrow { color: var(--green); font-weight: 650; letter-spacing: 1.5px; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.08; margin: 14px 0; letter-spacing: -2px; }
+    .hero p { max-width: 650px; color: var(--muted); font-size: 1.12rem; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+    .btn {
+      display: inline-block; padding: 10px 17px; border-radius: 7px;
+      border: 1px solid var(--border); color: var(--text); font-weight: 600;
+      background: var(--panel); transition: transform .2s, border-color .2s;
+    }
+    .btn.primary { background: #238636; border-color: #238636; color: white; }
+    .btn:hover { text-decoration: none; transform: translateY(-2px); border-color: var(--blue); }
+    section { padding: 54px 0; border-top: 1px solid var(--border); }
+    .section-title { font-size: 1.55rem; margin: 0 0 22px; }
+    .about { max-width: 760px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 10px; padding: 21px;
+      transition: transform .2s, border-color .2s;
+    }
+    .card:hover { transform: translateY(-3px); border-color: #53677d; }
+    .card h3 { margin: 0 0 8px; font-size: 1.08rem; }
+    .card p { color: var(--muted); margin: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; }
+    .tag {
+      color: #c9d1d9; background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 20px; padding: 5px 12px; font-size: .88rem;
+    }
+    .project-top { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+    .project-label { color: var(--muted); font-size: .8rem; }
+    .contact-card { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+    footer { text-align: center; color: var(--muted); padding: 28px 15px; border-top: 1px solid var(--border); font-size: .88rem; }
+    .fade { animation: rise .7s ease both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 650px) {
+      .topbar { align-items: flex-start; gap: 12px; flex-direction: column; }
+      nav { gap: 14px; }
+      .hero { min-height: 420px; padding: 65px 0; }
+      .grid { grid-template-columns: 1fr; }
+      h1 { letter-spacing: -1px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">Gian Rosales</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero" id="home" style="border:0">
+        <div class="fade">
+          <div class="eyebrow">Hello, world! · IT Student</div>
+          <h1>I'm Gian Rosales<span style="color:var(--green)">.</span></h1>
+          <p>
+            Hi! I'm Gian B. Rosales, a second-year Information Technology student
+            interested in programming, technology, and building useful digital experiences.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">View my projects</a>
+            <a class="btn" href="https://github.com/gianrosales251-lgtm" target="_blank" rel="noopener">Visit my GitHub ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="about">
+          I'm a second-year IT student from the Philippines. I'm currently developing
+          my skills in programming and web development through coursework, practice,
+          and personal projects. This portfolio is where I'll share what I'm learning
+          and the projects I create along the way.
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">C++</span>
+          <span class="tag">Java</span>
+          <span class="tag">Problem Solving</span>
+          <span class="tag">Basic Web Development</span>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="project-top">
+              <h3>Gian-Rosales</h3>
+              <span class="project-label">GitHub repository</span>
+            </div>
+            <p>My first public GitHub repository. I'll use this space to organize and share my coding work.</p>
+            <p style="margin-top:14px"><a href="https://github.com/gianrosales251-lgtm/Gian-Rosales" target="_blank" rel="noopener">View repository ↗</a></p>
+          </article>
+          <article class="card">
+            <div class="project-top">
+              <h3>Programming Exercises</h3>
+              <span class="project-label">Coursework</span>
+            </div>
+            <p>A collection of programming activities and exercises as I continue learning C++ and Java.</p>
+            <p style="margin-top:14px"><a href="https://github.com/gianrosales251-lgtm" target="_blank" rel="noopener">Check my GitHub ↗</a></p>
+          </article>
+        </div>
+        <p class="project-label" style="margin-top:14px">You can replace these sample project cards with links to your finished projects.</p>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="card contact-card">
+          <div>
+            <h3>Let's connect.</h3>
+            <p>For questions or collaboration, you can reach me through GitHub.</p>
+          </div>
+          <a class="btn primary" href="https://github.com/gianrosales251-lgtm" target="_blank" rel="noopener">Contact via GitHub ↗</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>© <span id="year"></span> Gian Rosales · Built with HTML & CSS</footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
